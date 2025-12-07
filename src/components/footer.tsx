@@ -49,7 +49,7 @@ export default function Footer() {
           
           <div className="md:col-span-4 flex flex-col items-center md:items-start text-center md:text-left">
             <Link href="/" className="flex items-center gap-2 mb-4 text-foreground">
-              <Image src="https://iili.io/KkYGiil.png" alt="Evol-vance Logo" width={150} height={40} />
+              <Image src="https://iili.io/fuxULX4.png" alt="Evol-vance Logo" width={150} height={40} />
             </Link>
             <p className="text-muted-foreground text-sm max-w-xs">
               Fusionamos IA, Experiencias Inmersivas y Marketing Estratégico para llevar tu empresa a la siguiente dimensión.

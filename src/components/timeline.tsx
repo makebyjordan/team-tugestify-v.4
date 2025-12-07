@@ -48,7 +48,7 @@ export default async function Timeline() {
             <div className="absolute left-4 md:left-1/2 top-0 h-full w-0.5 bg-border" aria-hidden="true"></div>
             
             <div className="space-y-12">
-              {events.map((event, index) => (
+              {(events || defaultContent.events).map((event, index) => (
                 <FadeIn key={index} delay={index * 0.1}>
                   <div className="relative pl-12 md:pl-0">
                     <div className="absolute left-4 md:left-1/2 top-1 -translate-x-1/2 w-4 h-4 bg-background border-2 border-primary rounded-full"></div>

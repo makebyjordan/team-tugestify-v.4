@@ -45,6 +45,11 @@ export default async function Services() {
         title: 'Ayúdate de la realidad virtual',
         description: 'Diseñamos experiencias inmersivas que conectan a tu público. La realidad virtual es una herramienta estratégica para emocionar, educar e impulsar tu negocio.',
       },
+      {
+        icon: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>`,
+        title: 'Aprende de Jordan',
+        description: 'Accede a nuestra plataforma educativa con cursos, tutoriales y recursos de aprendizaje diseñados para potenciar tus habilidades y conocimientos.',
+      },
     ]
   };
 
@@ -64,6 +69,9 @@ export default async function Services() {
     if (lowerCaseTitle.includes('realidad virtual')) {
       return "/view-service/vr";
     }
+    if (lowerCaseTitle.includes('aprende de jordan')) {
+      return "/view-service/aprendedejordan";
+    }
     return "/services";
   };
 
@@ -77,7 +85,7 @@ export default async function Services() {
           </h2>
         </FadeIn>
         <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
-          {items.map((service, index) => {
+          {(items || defaultContent.items).map((service, index) => {
             return (
                 <FadeIn key={index} delay={index * 0.1}>
                   <div className="card-animated-border h-full">

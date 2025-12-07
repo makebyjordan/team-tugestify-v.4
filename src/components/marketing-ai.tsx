@@ -74,7 +74,7 @@ export default async function MarketingAI() {
           </FadeIn>
           <FadeIn delay={0.2}>
             <div className="grid grid-cols-2 gap-6">
-              {featureCards.map((card, index) => (
+              {(featureCards || defaultContent.featureCards).map((card, index) => (
                 <div className="card-animated-border" key={index}>
                   <InteractiveCard className="h-full text-center p-4 card-gradient-hover">
                       <CardHeader className="p-2">

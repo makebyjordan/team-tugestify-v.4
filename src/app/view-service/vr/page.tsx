@@ -6,7 +6,7 @@ import { ContactModal } from '@/components/contact-modal';
 import { FadeIn } from '@/components/fade-in';
 import { Megaphone, Globe, Smile, Utensils, GraduationCap, Home, HeartPulse, Cog } from 'lucide-react';
 import Image from 'next/image';
-import heroImage from '@/images/hero-evolvance-realidad-virtual.jpg';
+import heroImage from '@/images/hero-Evolvance-realidad-virtual.jpg';
 
 
 const serviceCards = [

@@ -1,22 +1,21 @@
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google'; // 1. Importar la fuente desde next/font
+import { Inter } from 'next/font/google';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 import { AuthProvider } from '@/contexts/AuthContext';
+import AnimatedBackground from '@/components/animated-background';
 
-// 2. Configurar la fuente que se va a usar
 const inter = Inter({ 
   subsets: ['latin'],
-  display: 'swap', // Asegura que el texto sea visible mientras carga la fuente
-  variable: '--font-inter', // Opcional: para usar con variables CSS en Tailwind
+  display: 'swap',
+  variable: '--font-inter',
 });
 
 export const metadata: Metadata = {
   title: 'Evolvance',
   description: 'Diseñamos el Futuro de tu Crecimiento.',
-  // 3. Añadir la información del favicon aquí
   icons: {
-    icon: '/favicon.ico', // Asegúrate de que este archivo exista en tu carpeta /public
+    icon: '/favicon.ico',
   },
 };
 
@@ -26,12 +25,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    // 4. Se elimina la etiqueta <head> y se aplica la fuente al <html>
     <html lang="es" className={`${inter.variable} dark`}>
-      {/* El <head> es generado automáticamente por Next.js */}
-      <body className="font-body antialiased">
+      <body className="font-body antialiased bg-transparent">
+        {/* Fondo animado global */}
+        <AnimatedBackground />
+        
         <AuthProvider>
-            {children}
+          {children}
         </AuthProvider>
         <Toaster />
       </body>

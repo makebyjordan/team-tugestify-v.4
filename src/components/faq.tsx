@@ -47,7 +47,7 @@ export default async function Faq() {
         <FadeIn delay={0.2}>
           <div className="mt-12 bg-card p-6 rounded-lg">
             <Accordion type="single" collapsible className="w-full">
-              {items.map((item, index) => (
+              {(items || defaultContent.items).map((item, index) => (
                   <AccordionItem value={`item-${index}`} key={index}>
                       <AccordionTrigger className="text-left font-bold text-lg">{item.question}</AccordionTrigger>
                       <AccordionContent className="text-muted-foreground text-base">

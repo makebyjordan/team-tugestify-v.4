@@ -50,7 +50,7 @@ export default async function Philosophy() {
           </h2>
         </FadeIn>
         <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6">
-          {points.map((point, index) => {
+          {(points || defaultContent.points).map((point, index) => {
             return (
             <FadeIn key={index} delay={index * 0.1}>
               <div className="card-animated-border h-full">

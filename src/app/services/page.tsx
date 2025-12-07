@@ -13,7 +13,7 @@ import Footer from '@/components/footer';
 import teamImages from '@/lib/placeholder-images.json';
 import Link from 'next/link';
 import Image from 'next/image';
-import heroImage from '@/images/hero-evolvance-software.jpg';
+import heroImage from '@/images/hero-Evolvance-software.jpg';
 
 
 export default function ServicesPage() {
@@ -72,7 +72,7 @@ export default function ServicesPage() {
                                             </CardContent>
                                             <CardFooter className="p-0">
                                                 <Button asChild variant="link" className="p-0 font-semibold text-primary hover:text-sky-300 transition-colors flex items-center gap-2">
-                                                    <a href="https://evolvance.es/view-service/ia" target="_blank" rel="noopener noreferrer">Saber más <ArrowRight className="h-4 w-4" /></a>
+                                                    <a href="https://Evolvance.es/view-service/ia" target="_blank" rel="noopener noreferrer">Saber más <ArrowRight className="h-4 w-4" /></a>
                                                 </Button>
                                             </CardFooter>
                                         </Card>
@@ -88,7 +88,7 @@ export default function ServicesPage() {
                                             </CardContent>
                                             <CardFooter className="p-0">
                                                 <Button asChild variant="link" className="p-0 font-semibold text-primary hover:text-sky-300 transition-colors flex items-center gap-2">
-                                                    <a href="https://evolvance.es/view-service/marketing" target="_blank" rel="noopener noreferrer">Saber más <ArrowRight className="h-4 w-4" /></a>
+                                                    <a href="https://Evolvance.es/view-service/marketing" target="_blank" rel="noopener noreferrer">Saber más <ArrowRight className="h-4 w-4" /></a>
                                                 </Button>
                                             </CardFooter>
                                         </Card>
@@ -104,7 +104,7 @@ export default function ServicesPage() {
                                             </CardContent>
                                             <CardFooter className="p-0">
                                                 <Button asChild variant="link" className="p-0 font-semibold text-primary hover:text-sky-300 transition-colors flex items-center gap-2">
-                                                    <a href="https://evolvance.es/view-service/software" target="_blank" rel="noopener noreferrer">Saber más <ArrowRight className="h-4 w-4" /></a>
+                                                    <a href="https://Evolvance.es/view-service/software" target="_blank" rel="noopener noreferrer">Saber más <ArrowRight className="h-4 w-4" /></a>
                                                 </Button>
                                             </CardFooter>
                                         </Card>
@@ -120,7 +120,7 @@ export default function ServicesPage() {
                                             </CardContent>
                                             <CardFooter className="p-0">
                                                 <Button asChild variant="link" className="p-0 font-semibold text-primary hover:text-sky-300 transition-colors flex items-center gap-2">
-                                                    <a href="https://evolvance.es/view-service/vr" target="_blank" rel="noopener noreferrer">Saber más <ArrowRight className="h-4 w-4" /></a>
+                                                    <a href="https://Evolvance.es/view-service/vr" target="_blank" rel="noopener noreferrer">Saber más <ArrowRight className="h-4 w-4" /></a>
                                                 </Button>
                                             </CardFooter>
                                         </Card>
@@ -203,7 +203,7 @@ export default function ServicesPage() {
 
                                                 {/* 👇 AQUÍ ESTÁ LA CORRECCIÓN DEL ENLACE 👇 */}
                                                 <Button asChild variant="link" className="p-0 text-accent font-semibold flex items-center gap-2">
-                                                    <a href="https://corecons.evolvance.es/" target="_blank" rel="noopener noreferrer">
+                                                    <a href="https://corecons.Evolvance.es/" target="_blank" rel="noopener noreferrer">
                                                         Ver caso de estudio <ArrowRight className="h-4 w-4" />
                                                     </a>
                                                 </Button>

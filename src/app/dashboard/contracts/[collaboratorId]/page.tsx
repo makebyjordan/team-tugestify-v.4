@@ -83,7 +83,7 @@ export default function SignContractPage() {
         '{{name}}': collaborator.name,
         '{{email}}': collaborator.email,
         '{{phone}}': collaborator.phone,
-        '{{evolvance_signature}}': `<input type="text" placeholder="Firma de Evol-vance..." class="border-b-2 border-gray-400 focus:border-primary outline-none w-full p-1 bg-transparent">`,
+        '{{Evolvance_signature}}': `<input type="text" placeholder="Firma de Evol-vance..." class="border-b-2 border-gray-400 focus:border-primary outline-none w-full p-1 bg-transparent">`,
         '{{collaborator_signature}}': `<input type="text" placeholder="Firma del Colaborador..." class="border-b-2 border-gray-400 focus:border-primary outline-none w-full p-1 bg-transparent">`
     };
     

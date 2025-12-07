@@ -10,7 +10,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 import { cn } from '@/lib/utils';
 import { BrainCircuit, Briefcase, Handshake, HeartHandshake, Users } from 'lucide-react';
 import Image from 'next/image';
-import heroImage from '@/images/hero-evolvance-ia-automatizaciones.jpg';
+import heroImage from '@/images/hero-Evolvance-ia-automatizaciones.jpg';
 import Link from 'next/link';
 
 

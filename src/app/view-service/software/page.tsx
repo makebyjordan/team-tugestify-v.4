@@ -10,7 +10,7 @@ import { FadeIn } from '@/components/fade-in';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Code, Search, Palette, Rocket, Users, BarChart, ShieldCheck, Eye, Shield, LifeBuoy } from 'lucide-react';
-import heroImage from '@/images/hero-evolvance-software.jpg';
+import heroImage from '@/images/hero-Evolvance-software.jpg';
 
 const FAQS = [
     {

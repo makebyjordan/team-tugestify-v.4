@@ -10,7 +10,7 @@ import { FadeIn } from '@/components/fade-in';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { cn } from '@/lib/utils';
 import { Check } from 'lucide-react';
-import heroImage from '@/images/hero-evolvance-marketing-digital.jpg';
+import heroImage from '@/images/hero-Evolvance-marketing-digital.jpg';
 
 const TABS = [
   { id: 'redes', label: 'Redes Sociales' },

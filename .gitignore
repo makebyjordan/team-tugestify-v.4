@@ -58,3 +58,5 @@ backup/
 *.tar.gz
 *.zip
 /src/generated/prisma
+.env
+.env.local
